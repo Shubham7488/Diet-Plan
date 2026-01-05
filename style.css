@@ -1,0 +1,51 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #f4f6fb;
+  padding: 16px;
+  max-width: 600px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+}
+
+select {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  margin: 12px 0;
+}
+
+.meals {
+  display: grid;
+  gap: 12px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  cursor: pointer;
+  transition: transform 0.1s, background 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.01);
+}
+
+.card.active {
+  background: #e6f0ff;
+}
+
+.card h3 {
+  margin: 0 0 6px;
+  font-size: 14px;
+  color: #4674c1;
+}
+
+.card p {
+  margin: 0;
+  font-size: 15px;
+}
