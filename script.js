@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", () => {
       "Pre Workout": "Dry fruit",
       "Breakfast": "Milk, 2 boiled eggs",
       "Lunch": "Rice (1 small bowl), Kabli chana, Salad",
-      "Snacks": "Fruit bowl",
+      "Snacks": "Soyabin boiled",
       "Dinner": "Grilled chicken / paneer, Vegetables"
     },
     Wednesday: {
@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", () => {
       "Pre Workout": "1 banana",
       "Breakfast": "2 bread + peanut butter, 1 glass milk",
       "Lunch": "2 roti, Dal, Mixed vegetable sabzi, Salad",
-      "Snacks": "Fruit + coconut water",
+      "Snacks": "Soyabin boiled",
       "Dinner": "Paneer vegetable soup"
     },
     Friday: {
@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded", () => {
       "Pre Workout": "1 banana, 1 tsp honey in warm water",
       "Breakfast": "Vegetable poha",
       "Lunch": "Khichdi, Salad",
-      "Snacks": "Fruit",
+      "Snacks": "Roasted chana",
       "Dinner": "Omelette (3 egg whites + 1 whole), Soup"
     },
     Sunday: {
@@ -54,7 +54,7 @@ document.addEventListener("DOMContentLoaded", () => {
       "Pre Workout": "Any of the above",
       "Breakfast": "Besan chilla (2), Mint chutney",
       "Lunch": "Rice (small bowl), Rajma / chole, Salad",
-      "Snacks": "Fruit bowl",
+      "Snacks": "Roasted makhana",
       "Dinner": "Grilled paneer"
     }
   };
@@ -102,4 +102,3 @@ document.addEventListener("DOMContentLoaded", () => {
 
   renderDay(); // initial load
 });
-
